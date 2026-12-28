@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.workswithachu.me/brand/achucore-tech.webp"><img src="./logos/achucore-tech.webp" width="176" alt="Achucore Tech company logo"></a>
+  <a href="https://www.workswithachu.me/brand/achucore-tech.webp"><img src="../achucore-tech.webp" width="176" alt="Achucore Tech company logo"></a>
 </p>
 
 <h1 align="center">Achucore Tech</h1>
@@ -10,7 +10,7 @@ Achucore Tech is an independent technology team based in Chennai, Tamil Nadu, In
 
 ## Works with Achu
 
-<a href="https://www.workswithachu.me/brand/works-with-achu.webp"><img align="right" src="./logos/works-with-achu.webp" width="104" alt="Works with Achu robot app icon"></a>
+<a href="https://www.workswithachu.me/brand/works-with-achu.webp"><img align="right" src="../works-with-achu.webp" width="104" alt="Works with Achu robot app icon"></a>
 
 *Think. Create. Build with Achu.*
 
